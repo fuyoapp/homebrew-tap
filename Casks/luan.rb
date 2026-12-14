@@ -1,6 +1,6 @@
 cask "luan" do
-  version "0.1.0,190"
-  sha256 "515f1b7b0c55cdd83fcba560663e236c242b80ccb3d1a2d987e29b5314598baf"
+  version "0.1.1,193"
+  sha256 "272dbd24d1f7a6ec0c8b1e9fe60cb684354590000ca2d58d3d919c84a9b681c8"
 
   url "https://github.com/onepiece-studio/Luan-macOS/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Luan-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Luan"
