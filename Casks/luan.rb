@@ -1,6 +1,6 @@
 cask "luan" do
-  version "0.1.1,193"
-  sha256 "272dbd24d1f7a6ec0c8b1e9fe60cb684354590000ca2d58d3d919c84a9b681c8"
+  version "0.1.2,198"
+  sha256 "3d5c1db241ef87c4c4682c83f9929162718d50c06f7207ec7a0ce21a69c13de2"
 
   url "https://github.com/fuyoapp/Luan-macOS/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Luan-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Luan"
