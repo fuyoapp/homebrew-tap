@@ -2,13 +2,13 @@ cask "luan" do
   version "0.1.1,193"
   sha256 "272dbd24d1f7a6ec0c8b1e9fe60cb684354590000ca2d58d3d919c84a9b681c8"
 
-  url "https://github.com/onepiece-studio/Luan-macOS/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Luan-#{version.csv.first}-#{version.csv.second}.dmg"
+  url "https://github.com/fuyoapp/Luan-macOS/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Luan-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Luan"
   desc "Sound cues for your coding workflow"
   homepage "https://luan.fuyo.app/"
 
   livecheck do
-    url "https://raw.githubusercontent.com/onepiece-studio/Luan-macOS/main/appcast.xml"
+    url "https://raw.githubusercontent.com/fuyoapp/Luan-macOS/main/appcast.xml"
     strategy :sparkle
   end
 
